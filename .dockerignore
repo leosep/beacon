@@ -1,0 +1,10 @@
+*
+!VERSION
+!LICENSE
+!LICENSES.md
+!NOTICE.md
+!catalog
+!docs
+!server/package.json
+!server/src
+!server/public

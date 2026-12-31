@@ -1,0 +1,831 @@
+{
+ "schemaVersion": 1,
+ "groups": [
+  {
+   "id": "pain",
+   "name": "Pain and fever",
+   "conditions": [
+    {
+     "id": "fever",
+     "name": "Fever",
+     "terms": [
+      "fever",
+      "reduces fever",
+      "antipyretic"
+     ]
+    },
+    {
+     "id": "headache",
+     "name": "Headache",
+     "terms": [
+      "headache"
+     ]
+    },
+    {
+     "id": "migraine",
+     "name": "Migraine",
+     "terms": [
+      "migraine"
+     ]
+    },
+    {
+     "id": "back-pain",
+     "name": "Back pain",
+     "terms": [
+      "backache",
+      "back pain"
+     ]
+    },
+    {
+     "id": "arthritis",
+     "name": "Arthritis",
+     "terms": [
+      "arthritis",
+      "osteoarthritis"
+     ]
+    },
+    {
+     "id": "muscle-pain",
+     "name": "Muscle aches",
+     "terms": [
+      "muscular aches",
+      "muscle aches",
+      "muscle spasm"
+     ]
+    },
+    {
+     "id": "toothache",
+     "name": "Toothache",
+     "terms": [
+      "toothache"
+     ]
+    },
+    {
+     "id": "period-pain",
+     "name": "Period pain",
+     "terms": [
+      "menstrual cramps",
+      "dysmenorrhea"
+     ]
+    },
+    {
+     "id": "severe-pain",
+     "name": "Severe pain",
+     "terms": [
+      "severe pain",
+      "pain severe enough"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breathing",
+   "name": "Cold, cough and breathing",
+   "conditions": [
+    {
+     "id": "common-cold",
+     "name": "Common cold",
+     "terms": [
+      "common cold",
+      "nasal congestion"
+     ]
+    },
+    {
+     "id": "cough",
+     "name": "Cough",
+     "terms": [
+      "cough"
+     ]
+    },
+    {
+     "id": "sore-throat",
+     "name": "Sore throat",
+     "terms": [
+      "sore throat",
+      "pharyngitis"
+     ]
+    },
+    {
+     "id": "sinusitis",
+     "name": "Sinus infection",
+     "terms": [
+      "sinusitis"
+     ]
+    },
+    {
+     "id": "asthma",
+     "name": "Asthma",
+     "terms": [
+      "asthma"
+     ]
+    },
+    {
+     "id": "copd",
+     "name": "COPD",
+     "terms": [
+      "chronic obstructive pulmonary disease",
+      "copd"
+     ]
+    },
+    {
+     "id": "pneumonia",
+     "name": "Pneumonia",
+     "terms": [
+      "pneumonia"
+     ]
+    },
+    {
+     "id": "influenza",
+     "name": "Influenza",
+     "terms": [
+      "influenza"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digestion",
+   "name": "Stomach and digestion",
+   "conditions": [
+    {
+     "id": "heartburn",
+     "name": "Heartburn",
+     "terms": [
+      "heartburn",
+      "acid indigestion",
+      "gastroesophageal reflux"
+     ]
+    },
+    {
+     "id": "nausea",
+     "name": "Nausea and vomiting",
+     "terms": [
+      "nausea",
+      "vomiting"
+     ]
+    },
+    {
+     "id": "motion-sickness",
+     "name": "Motion sickness",
+     "terms": [
+      "motion sickness"
+     ]
+    },
+    {
+     "id": "diarrhea",
+     "name": "Diarrhea",
+     "terms": [
+      "diarrhea"
+     ]
+    },
+    {
+     "id": "constipation",
+     "name": "Constipation",
+     "terms": [
+      "constipation"
+     ]
+    },
+    {
+     "id": "ulcer",
+     "name": "Stomach ulcer",
+     "terms": [
+      "gastric ulcer",
+      "duodenal ulcer"
+     ]
+    },
+    {
+     "id": "worms",
+     "name": "Intestinal worms",
+     "terms": [
+      "pinworm",
+      "roundworm",
+      "hookworm",
+      "tapeworm",
+      "helminth"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skin",
+   "name": "Skin, wounds and bites",
+   "conditions": [
+    {
+     "id": "minor-wounds",
+     "name": "Cuts and scrapes",
+     "terms": [
+      "minor cuts",
+      "scrapes",
+      "skin wound"
+     ]
+    },
+    {
+     "id": "burns",
+     "name": "Burns",
+     "terms": [
+      "burns",
+      "sunburn"
+     ]
+    },
+    {
+     "id": "itching",
+     "name": "Itching and rash",
+     "terms": [
+      "itching",
+      "rash",
+      "pruritus"
+     ]
+    },
+    {
+     "id": "eczema",
+     "name": "Eczema",
+     "terms": [
+      "eczema",
+      "atopic dermatitis"
+     ]
+    },
+    {
+     "id": "fungal-skin",
+     "name": "Fungal skin infection",
+     "terms": [
+      "athlete's foot",
+      "tinea",
+      "ringworm",
+      "jock itch"
+     ]
+    },
+    {
+     "id": "skin-infection",
+     "name": "Bacterial skin infection",
+     "terms": [
+      "skin and skin structure infection",
+      "impetigo"
+     ]
+    },
+    {
+     "id": "acne",
+     "name": "Acne",
+     "terms": [
+      "acne"
+     ]
+    },
+    {
+     "id": "insect-bites",
+     "name": "Insect bites and stings",
+     "terms": [
+      "insect bites",
+      "insect stings"
+     ]
+    },
+    {
+     "id": "lice-scabies",
+     "name": "Lice and scabies",
+     "terms": [
+      "lice",
+      "scabies"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "allergy",
+   "name": "Allergy",
+   "conditions": [
+    {
+     "id": "hay-fever",
+     "name": "Hay fever",
+     "terms": [
+      "hay fever",
+      "allergic rhinitis",
+      "upper respiratory allergies"
+     ]
+    },
+    {
+     "id": "hives",
+     "name": "Hives",
+     "terms": [
+      "urticaria",
+      "hives"
+     ]
+    },
+    {
+     "id": "anaphylaxis",
+     "name": "Severe allergic reaction",
+     "terms": [
+      "anaphylaxis",
+      "anaphylactic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infection",
+   "name": "Infections",
+   "conditions": [
+    {
+     "id": "urinary-infection",
+     "name": "Urinary tract infection",
+     "terms": [
+      "urinary tract infection"
+     ]
+    },
+    {
+     "id": "ear-infection",
+     "name": "Ear infection",
+     "terms": [
+      "otitis"
+     ]
+    },
+    {
+     "id": "eye-infection",
+     "name": "Eye infection",
+     "terms": [
+      "conjunctivitis"
+     ]
+    },
+    {
+     "id": "malaria",
+     "name": "Malaria",
+     "terms": [
+      "malaria"
+     ]
+    },
+    {
+     "id": "tuberculosis",
+     "name": "Tuberculosis",
+     "terms": [
+      "tuberculosis"
+     ]
+    },
+    {
+     "id": "cholera",
+     "name": "Cholera",
+     "terms": [
+      "cholera"
+     ]
+    },
+    {
+     "id": "hiv",
+     "name": "HIV",
+     "terms": [
+      "hiv-1 infection",
+      "hiv infection"
+     ]
+    },
+    {
+     "id": "herpes",
+     "name": "Herpes and cold sores",
+     "terms": [
+      "herpes",
+      "cold sores"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "Heart and circulation",
+   "conditions": [
+    {
+     "id": "high-blood-pressure",
+     "name": "High blood pressure",
+     "terms": [
+      "hypertension",
+      "lower blood pressure"
+     ]
+    },
+    {
+     "id": "angina",
+     "name": "Angina",
+     "terms": [
+      "angina"
+     ]
+    },
+    {
+     "id": "heart-failure",
+     "name": "Heart failure",
+     "terms": [
+      "heart failure"
+     ]
+    },
+    {
+     "id": "high-cholesterol",
+     "name": "High cholesterol",
+     "terms": [
+      "hyperlipidemia",
+      "hypercholesterolemia",
+      "ldl-c"
+     ]
+    },
+    {
+     "id": "blood-clots",
+     "name": "Blood clots",
+     "terms": [
+      "venous thrombosis",
+      "pulmonary embolism",
+      "thromboembolism"
+     ]
+    },
+    {
+     "id": "irregular-heartbeat",
+     "name": "Irregular heartbeat",
+     "terms": [
+      "atrial fibrillation",
+      "arrhythmia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chronic",
+   "name": "Long-term conditions",
+   "conditions": [
+    {
+     "id": "diabetes",
+     "name": "Diabetes",
+     "terms": [
+      "diabetes mellitus",
+      "glycemic control"
+     ]
+    },
+    {
+     "id": "thyroid",
+     "name": "Thyroid disease",
+     "terms": [
+      "hypothyroidism",
+      "hyperthyroidism"
+     ]
+    },
+    {
+     "id": "gout",
+     "name": "Gout",
+     "terms": [
+      "gout"
+     ]
+    },
+    {
+     "id": "osteoporosis",
+     "name": "Osteoporosis",
+     "terms": [
+      "osteoporosis"
+     ]
+    },
+    {
+     "id": "anemia",
+     "name": "Anemia",
+     "terms": [
+      "anemia"
+     ]
+    },
+    {
+     "id": "epilepsy",
+     "name": "Epilepsy and seizures",
+     "terms": [
+      "seizures",
+      "epilepsy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "name": "Mind and sleep",
+   "conditions": [
+    {
+     "id": "depression",
+     "name": "Depression",
+     "terms": [
+      "major depressive",
+      "depression"
+     ]
+    },
+    {
+     "id": "anxiety",
+     "name": "Anxiety",
+     "terms": [
+      "anxiety"
+     ]
+    },
+    {
+     "id": "insomnia",
+     "name": "Trouble sleeping",
+     "terms": [
+      "insomnia",
+      "sleeplessness",
+      "sleep-aid"
+     ]
+    },
+    {
+     "id": "schizophrenia",
+     "name": "Schizophrenia",
+     "terms": [
+      "schizophrenia"
+     ]
+    },
+    {
+     "id": "bipolar",
+     "name": "Bipolar disorder",
+     "terms": [
+      "bipolar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emergency",
+   "name": "Exposure and poisoning",
+   "conditions": [
+    {
+     "id": "overdose",
+     "name": "Opioid overdose",
+     "terms": [
+      "opioid overdose",
+      "opioid depression"
+     ]
+    },
+    {
+     "id": "poisoning",
+     "name": "Poisoning",
+     "terms": [
+      "poisoning",
+      "antidote"
+     ]
+    },
+    {
+     "id": "radiation",
+     "name": "Radiation emergency",
+     "terms": [
+      "radiation emergency",
+      "radioactive iodine"
+     ]
+    },
+    {
+     "id": "dehydration",
+     "name": "Dehydration",
+     "terms": [
+      "dehydration",
+      "fluid replenishment"
+     ]
+    },
+    {
+     "id": "hypothermia",
+     "name": "Hypothermia and cold",
+     "terms": [
+      "hypothermia"
+     ]
+    },
+    {
+     "id": "heat-illness",
+     "name": "Heat illness",
+     "terms": [
+      "heat stroke",
+      "heat exhaustion"
+     ]
+    }
+   ]
+  }
+ ],
+ "remedies": [
+  {
+   "id": "rest-fluids-fever",
+   "name": "Rest and extra fluids",
+   "conditions": [
+    "fever",
+    "influenza",
+    "common-cold"
+   ],
+   "advice": "Drink water or clear fluids often, wear light clothing and rest. Keep the room comfortable, not cold.",
+   "caution": "Get medical help for a baby under 3 months with a fever, a stiff neck, confusion, trouble breathing or a fever that lasts more than a few days.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/fever.html"
+   }
+  },
+  {
+   "id": "oral-rehydration",
+   "name": "Oral rehydration solution",
+   "conditions": [
+    "diarrhea",
+    "dehydration",
+    "cholera",
+    "nausea"
+   ],
+   "advice": "Mix a packet of oral rehydration salts exactly as the label says, with safe water, and take small sips often. It replaces both water and salts.",
+   "caution": "Get help urgently if someone cannot keep fluids down, passes almost no urine, is very sleepy or confused, or has blood in the stool.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/dehydration.html"
+   }
+  },
+  {
+   "id": "cool-burn",
+   "name": "Cool running water",
+   "conditions": [
+    "burns"
+   ],
+   "advice": "Hold a small burn under cool running water for several minutes, then cover it loosely with a clean, dry dressing. Remove rings before swelling starts.",
+   "caution": "Do not use ice, butter or oils, and do not break blisters. Large, deep, electrical or chemical burns, or burns on the face, hands or genitals, need medical care.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/burns.html"
+   }
+  },
+  {
+   "id": "clean-wound",
+   "name": "Wash and cover",
+   "conditions": [
+    "minor-wounds"
+   ],
+   "advice": "Wash your hands, press with a clean cloth to stop bleeding, rinse the wound with clean water and cover it. Change the dressing when it is wet or dirty.",
+   "caution": "Get help for bleeding that does not stop, a deep or dirty wound, an animal bite, or spreading redness, pus or fever. Ask whether a tetanus booster is due.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/woundsandinjuries.html"
+   }
+  },
+  {
+   "id": "salt-gargle",
+   "name": "Warm salt-water gargle",
+   "conditions": [
+    "sore-throat"
+   ],
+   "advice": "Gargle with warm water and a little salt, then spit it out. Warm drinks and cold foods can also soothe a sore throat.",
+   "caution": "Not for small children who cannot gargle. Get help for trouble breathing or swallowing, or a severe sore throat with a high fever.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/sorethroat.html"
+   }
+  },
+  {
+   "id": "honey-cough",
+   "name": "Honey for a cough",
+   "conditions": [
+    "cough",
+    "common-cold"
+   ],
+   "advice": "A spoonful of honey, alone or in a warm drink, may ease a cough.",
+   "caution": "Never give honey to a child under 1 year old. Get help for trouble breathing, chest pain, or coughing up blood.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/cough.html"
+   }
+  },
+  {
+   "id": "fibre-water",
+   "name": "Fibre, water and movement",
+   "conditions": [
+    "constipation"
+   ],
+   "advice": "Eat more fruit, vegetables and whole grains, drink enough water and stay active. Add fibre gradually.",
+   "caution": "Get help for strong belly pain, vomiting, blood in the stool, or no gas or stool at all.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/constipation.html"
+   }
+  },
+  {
+   "id": "reflux-habits",
+   "name": "Smaller meals, stay upright",
+   "conditions": [
+    "heartburn"
+   ],
+   "advice": "Eat smaller meals, avoid lying down for a few hours after eating and raise the head of the bed.",
+   "caution": "Chest pain with sweating, shortness of breath or pain in the arm or jaw can be a heart attack. Treat it as an emergency.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/heartburn.html"
+   }
+  },
+  {
+   "id": "ginger-nausea",
+   "name": "Ginger",
+   "conditions": [
+    "nausea"
+   ],
+   "advice": "Ginger in food or tea may ease mild nausea, including during pregnancy.",
+   "caution": "It can cause heartburn. Ask a professional first if you are pregnant or take medicines, especially blood thinners.",
+   "source": {
+    "name": "U.S. National Center for Complementary and Integrative Health",
+    "url": "https://www.nccih.nih.gov/health/ginger"
+   }
+  },
+  {
+   "id": "peppermint-oil",
+   "name": "Peppermint",
+   "conditions": [
+    "headache"
+   ],
+   "advice": "Peppermint oil applied to the skin has been studied for tension headaches, with limited evidence.",
+   "caution": "Never apply it to the face of a baby or small child, and dilute it before use on skin.",
+   "source": {
+    "name": "U.S. National Center for Complementary and Integrative Health",
+    "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+   }
+  },
+  {
+   "id": "headache-rest",
+   "name": "Quiet, water and rest",
+   "conditions": [
+    "headache",
+    "migraine"
+   ],
+   "advice": "Rest in a dark, quiet room, drink water and place a cool cloth on the forehead. Note foods or events that seem to trigger headaches.",
+   "caution": "A sudden, very severe headache, or one with fever, stiff neck, weakness, confusion or after a head injury, is an emergency.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/headache.html"
+   }
+  },
+  {
+   "id": "sting-care",
+   "name": "Remove the stinger, cool the skin",
+   "conditions": [
+    "insect-bites"
+   ],
+   "advice": "Scrape out a stinger, wash with soap and water and use a wrapped cold pack to reduce swelling.",
+   "caution": "Swelling of the face or throat, trouble breathing or dizziness is an emergency: use an epinephrine injector if there is one and get help at once.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/insectbitesandstings.html"
+   }
+  },
+  {
+   "id": "rest-ice",
+   "name": "Rest, ice, compression, elevation",
+   "conditions": [
+    "muscle-pain"
+   ],
+   "advice": "Rest the injured part, use a wrapped cold pack for short periods, wrap it with a light bandage and keep it raised.",
+   "caution": "Get help if you cannot use the limb, it looks deformed, or it is numb, cold or pale.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/sprainsandstrains.html"
+   }
+  },
+  {
+   "id": "back-active",
+   "name": "Stay gently active",
+   "conditions": [
+    "back-pain"
+   ],
+   "advice": "Keep moving within your comfort, and use heat or cold on the sore area. Long bed rest usually does not help.",
+   "caution": "Get help for numbness between the legs, new weakness, loss of bladder or bowel control, or pain after a serious fall.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/backpain.html"
+   }
+  },
+  {
+   "id": "warmth-cramps",
+   "name": "Warmth and gentle exercise",
+   "conditions": [
+    "period-pain"
+   ],
+   "advice": "A heating pad or warm bath on the lower belly and light exercise can ease cramps.",
+   "caution": "Get help for sudden severe pain, very heavy bleeding or pain with fever.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/periodpain.html"
+   }
+  },
+  {
+   "id": "rash-cool",
+   "name": "Cool compress, no scratching",
+   "conditions": [
+    "itching"
+   ],
+   "advice": "After contact with an irritating plant, wash the skin at once with soap and water. Cool compresses can ease the itching.",
+   "caution": "Get help if the rash is near the eyes, covers a large area, looks infected or comes with trouble breathing.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/poisonivyoakandsumac.html"
+   }
+  },
+  {
+   "id": "sleep-habits",
+   "name": "Regular sleep habits",
+   "conditions": [
+    "insomnia"
+   ],
+   "advice": "Keep the same bedtime, avoid caffeine and screens late in the day, and sleep in a dark, quiet room.",
+   "caution": "See a professional if poor sleep lasts for weeks or affects daily life.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/insomnia.html"
+   }
+  },
+  {
+   "id": "travel-seat",
+   "name": "Look at the horizon",
+   "conditions": [
+    "motion-sickness"
+   ],
+   "advice": "Sit where there is least motion, look at the horizon, avoid reading and get fresh air.",
+   "caution": "Get help for vomiting that does not stop or signs of dehydration.",
+   "source": {
+    "name": "MedlinePlus, U.S. National Library of Medicine",
+    "url": "https://medlineplus.gov/motionsickness.html"
+   }
+  }
+ ]
+}

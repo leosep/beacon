@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "regions": {"world":"Worldwide","americas":"Americas","europe":"Europe and Africa","us":"United States and Canada"},
+  "transmit": {"none":"Listen only","licence":"Licence needed to transmit","free":"Licence-free with approved radios","distress":"Distress and calling; transmit only as its rules allow"},
+  "groups": [
+    {
+      "id": "broadcast",
+      "name": "News and broadcast",
+      "channels": [
+        {"id":"fm-broadcast","name":"FM radio","mhz":87.5,"toMhz":108,"mode":"WFM","region":"world","transmit":"none","note":"Local stations. The best first test for a new receiver, and often the first source of official information."},
+        {"id":"weather-radio","name":"Weather radio","mhz":162.4,"toMhz":162.55,"mode":"FM","region":"us","transmit":"none","note":"Continuous official forecasts and warnings. Seven channels, 25 kHz apart. Other countries may have no such service."},
+        {"id":"am-broadcast","name":"AM (medium wave) radio","mhz":0.53,"toMhz":1.7,"mode":"AM","region":"world","transmit":"none","note":"Carries hundreds of kilometers after dark. Needs a receiver that covers low frequencies."},
+        {"id":"shortwave-49m","name":"Shortwave, 49 meter band","mhz":5.9,"toMhz":6.2,"mode":"AM","region":"world","transmit":"none","note":"International news, best at night. Needs a receiver that covers low frequencies and a long wire."},
+        {"id":"shortwave-31m","name":"Shortwave, 31 meter band","mhz":9.4,"toMhz":9.9,"mode":"AM","region":"world","transmit":"none","note":"International news, evening and night. Same equipment as the 49 meter band."},
+        {"id":"time-signal","name":"Time signal WWV","mhz":10,"mode":"AM","region":"world","transmit":"none","note":"Exact time by voice and ticks from the United States; also on 2.5, 5 and 15 MHz. Sets a clock without internet."}
+      ]
+    },
+    {
+      "id": "emergency",
+      "name": "Distress and rescue",
+      "channels": [
+        {"id":"marine-16","name":"Marine channel 16","mhz":156.8,"mode":"FM","region":"world","transmit":"distress","note":"International voice distress and calling channel for ships and coast stations."},
+        {"id":"marine-vhf","name":"Other marine channels","mhz":156.025,"toMhz":157.425,"mode":"FM","region":"world","transmit":"licence","note":"Harbors, bridges, coast guard and ship-to-ship traffic."},
+        {"id":"air-emergency","name":"Aviation emergency","mhz":121.5,"mode":"AM","region":"world","transmit":"distress","note":"Aircraft in distress. Normally silent; do not expect traffic."},
+        {"id":"air-emergency-military","name":"Military aviation emergency","mhz":243,"mode":"AM","region":"world","transmit":"distress","note":"Military counterpart of 121.5 MHz."},
+        {"id":"beacons-406","name":"Emergency beacons","mhz":406,"toMhz":406.1,"mode":"Data","region":"world","transmit":"distress","note":"Short data bursts from beacons to satellites. A burst can be seen, but not understood by ear."}
+      ]
+    },
+    {
+      "id": "aviation",
+      "name": "Aviation",
+      "channels": [
+        {"id":"airband","name":"Airband voice","mhz":118,"toMhz":137,"mode":"AM","region":"world","transmit":"licence","note":"Towers, approach and aircraft. Needs AM, not FM. Helicopters and relief flights can often be heard."},
+        {"id":"adsb","name":"Aircraft positions (ADS-B)","mhz":1090,"mode":"Data","region":"world","transmit":"none","note":"Shown by the Aircraft Map app."}
+      ]
+    },
+    {
+      "id": "amateur",
+      "name": "Amateur radio",
+      "channels": [
+        {"id":"ham-2m-americas","name":"2 meter calling, Americas","mhz":146.52,"mode":"FM","region":"us","transmit":"licence","note":"Direct contacts without a repeater. Local networks often meet nearby; ask a local club before you need it."},
+        {"id":"ham-2m-europe","name":"2 meter calling, Europe","mhz":145.5,"mode":"FM","region":"europe","transmit":"licence","note":"Direct contacts without a repeater."},
+        {"id":"ham-2m","name":"2 meter band","mhz":144,"toMhz":148,"mode":"FM","region":"world","transmit":"licence","note":"The busiest local band in emergencies. Europe and Africa use only the part up to 146 MHz."},
+        {"id":"ham-70cm","name":"70 centimeter band","mhz":430,"toMhz":440,"mode":"FM","region":"world","transmit":"licence","note":"Local contacts and repeaters. Works better among buildings. Exact limits differ by country."},
+        {"id":"aprs-americas","name":"APRS positions and messages, North America","mhz":144.39,"mode":"Data","region":"us","transmit":"licence","note":"Short packets with positions, weather and messages."},
+        {"id":"aprs-europe","name":"APRS positions and messages, Europe","mhz":144.8,"mode":"Data","region":"europe","transmit":"licence","note":"Short packets with positions, weather and messages."},
+        {"id":"iss-voice","name":"International Space Station, voice","mhz":145.8,"mode":"FM","region":"world","transmit":"none","note":"Occasional voice and pictures, for about ten minutes per pass."},
+        {"id":"ham-40m","name":"40 meter band","mhz":7,"toMhz":7.3,"mode":"LSB","region":"world","transmit":"licence","note":"Regional contacts by day, farther by night. Many emergency networks meet here. Needs a low-frequency receiver. Ends at 7.2 MHz in some regions."},
+        {"id":"ham-20m","name":"20 meter band","mhz":14,"toMhz":14.35,"mode":"USB","region":"world","transmit":"licence","note":"Long-distance contacts by day. 14.300 MHz is widely used for emergency traffic. Needs a low-frequency receiver."}
+      ]
+    },
+    {
+      "id": "personal",
+      "name": "Personal radios",
+      "channels": [
+        {"id":"frs-gmrs-462","name":"FRS and GMRS, 462 MHz","mhz":462.55,"toMhz":462.725,"mode":"FM","region":"us","transmit":"free","note":"Common walkie-talkies. FRS needs no licence in the United States; GMRS power levels do."},
+        {"id":"frs-gmrs-467","name":"FRS and GMRS, 467 MHz","mhz":467.5625,"toMhz":467.7125,"mode":"FM","region":"us","transmit":"free","note":"Low-power walkie-talkie channels 8 to 14."},
+        {"id":"murs","name":"MURS","mhz":151.82,"toMhz":154.6,"mode":"FM","region":"us","transmit":"free","note":"Five channels up to 154.6 MHz. Licence-free in the United States only."},
+        {"id":"pmr446","name":"PMR446","mhz":446,"toMhz":446.2,"mode":"FM","region":"europe","transmit":"free","note":"Common licence-free walkie-talkies in Europe."},
+        {"id":"cb-9","name":"CB channel 9","mhz":27.065,"mode":"AM","region":"world","transmit":"free","note":"Traditional emergency channel. Few people still monitor it."},
+        {"id":"cb-19","name":"CB channel 19","mhz":27.185,"mode":"AM","region":"world","transmit":"free","note":"Drivers and trucks: road conditions in the Americas and parts of Europe."},
+        {"id":"cb-band","name":"CB, all 40 channels","mhz":26.965,"toMhz":27.405,"mode":"AM","region":"world","transmit":"free","note":"AM in the Americas; FM is common in Europe. Rules differ by country."}
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Data and sensors",
+      "channels": [
+        {"id":"ais","name":"Ship positions (AIS)","mhz":161.975,"toMhz":162.025,"mode":"Data","region":"world","transmit":"none","note":"Positions of ships near the coast, on 161.975 and 162.025 MHz."},
+        {"id":"meteor-satellite","name":"Meteor weather satellites","mhz":137,"toMhz":138,"mode":"Data","region":"world","transmit":"none","note":"Cloud pictures from space, a few passes a day. Needs a clear sky view and a V-shaped or helical antenna."},
+        {"id":"radiosondes","name":"Weather balloons","mhz":400.15,"toMhz":406,"mode":"Data","region":"world","transmit":"none","note":"Height, temperature and wind up to 30 km. Launched near midnight and noon UTC."},
+        {"id":"sensors-433","name":"Wireless sensors, 433 MHz","mhz":433.05,"toMhz":434.79,"mode":"Data","region":"world","transmit":"none","note":"Thermometers, rain gauges and door contacts in the neighborhood."},
+        {"id":"lora-us","name":"Mesh radios, Americas","mhz":902,"toMhz":928,"mode":"Data","region":"americas","transmit":"free","note":"Meshtastic and MeshCore. The receiver can show activity but not read encrypted messages."},
+        {"id":"lora-eu","name":"Mesh radios, Europe","mhz":863,"toMhz":870,"mode":"Data","region":"europe","transmit":"free","note":"Meshtastic and MeshCore. Strict limits on power and sending time."}
+      ]
+    }
+  ]
+}

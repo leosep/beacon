@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "world": {
+    "filename": "world.pmtiles",
+    "title": "World Overview",
+    "description": "Low-zoom global basemap (zoom 0-4). Lets you pan the whole planet and gives context around installed regions.",
+    "maxzoom": 4,
+    "sizeEstimateMb": 35
+  },
+  "groups": [
+    { "id": "us", "name": "United States" },
+    { "id": "europe", "name": "Europe" },
+    { "id": "americas", "name": "Americas" },
+    { "id": "asia-pacific", "name": "Asia & Pacific" },
+    { "id": "africa", "name": "Africa & Middle East" }
+  ],
+  "regions": [
+    { "id": "california", "name": "California", "group": "us", "bbox": [-124.48, 32.53, -114.13, 42.01], "maxzoom": 12, "sizeEstimateMb": 880 },
+    { "id": "texas", "name": "Texas", "group": "us", "bbox": [-106.65, 25.84, -93.51, 36.5], "maxzoom": 12, "sizeEstimateMb": 820 },
+    { "id": "florida", "name": "Florida", "group": "us", "bbox": [-87.63, 24.4, -80.03, 31.0], "maxzoom": 12, "sizeEstimateMb": 520 },
+    { "id": "new-york", "name": "New York", "group": "us", "bbox": [-79.76, 40.5, -71.86, 45.02], "maxzoom": 12, "sizeEstimateMb": 470 },
+    { "id": "washington", "name": "Washington", "group": "us", "bbox": [-124.85, 45.54, -116.92, 49.0], "maxzoom": 12, "sizeEstimateMb": 420 },
+    { "id": "oregon", "name": "Oregon", "group": "us", "bbox": [-124.57, 41.99, -116.46, 46.26], "maxzoom": 12, "sizeEstimateMb": 390 },
+    { "id": "illinois", "name": "Illinois", "group": "us", "bbox": [-91.51, 36.97, -87.02, 42.51], "maxzoom": 12, "sizeEstimateMb": 360 },
+    { "id": "pennsylvania", "name": "Pennsylvania", "group": "us", "bbox": [-80.52, 39.72, -74.69, 42.27], "maxzoom": 12, "sizeEstimateMb": 350 },
+    { "id": "colorado", "name": "Colorado", "group": "us", "bbox": [-109.06, 36.99, -102.04, 41.0], "maxzoom": 12, "sizeEstimateMb": 330 },
+    { "id": "arizona", "name": "Arizona", "group": "us", "bbox": [-114.82, 31.33, -109.04, 37.0], "maxzoom": 12, "sizeEstimateMb": 300 },
+    { "id": "massachusetts", "name": "Massachusetts", "group": "us", "bbox": [-73.51, 41.24, -69.93, 42.89], "maxzoom": 12, "sizeEstimateMb": 230 },
+    { "id": "georgia", "name": "Georgia", "group": "us", "bbox": [-85.61, 30.36, -80.84, 35.0], "maxzoom": 12, "sizeEstimateMb": 340 },
+    { "id": "north-carolina", "name": "North Carolina", "group": "us", "bbox": [-84.32, 33.84, -75.46, 36.59], "maxzoom": 12, "sizeEstimateMb": 350 },
+    { "id": "ohio", "name": "Ohio", "group": "us", "bbox": [-84.82, 38.4, -80.52, 42.33], "maxzoom": 12, "sizeEstimateMb": 340 },
+    { "id": "michigan", "name": "Michigan", "group": "us", "bbox": [-90.42, 41.7, -82.42, 48.3], "maxzoom": 12, "sizeEstimateMb": 390 },
+    { "id": "hawaii", "name": "Hawaii", "group": "us", "bbox": [-160.25, 18.9, -154.8, 22.25], "maxzoom": 12, "sizeEstimateMb": 28 },
+    { "id": "alaska", "name": "Alaska", "group": "us", "bbox": [-179.15, 51.2, -129.97, 71.4], "maxzoom": 11, "sizeEstimateMb": 460 },
+    { "id": "united-kingdom", "name": "United Kingdom", "group": "europe", "bbox": [-8.7, 49.8, 1.9, 60.9], "maxzoom": 12, "sizeEstimateMb": 520 },
+    { "id": "spain", "name": "Spain", "group": "europe", "bbox": [-18.2, 27.6, 4.4, 43.8], "maxzoom": 11, "sizeEstimateMb": 540 },
+    { "id": "france", "name": "France", "group": "europe", "bbox": [-5.2, 41.3, 9.6, 51.1], "maxzoom": 11, "sizeEstimateMb": 590 },
+    { "id": "germany", "name": "Germany", "group": "europe", "bbox": [5.8, 47.2, 15.1, 55.1], "maxzoom": 11, "sizeEstimateMb": 520 },
+    { "id": "italy", "name": "Italy", "group": "europe", "bbox": [6.6, 35.5, 18.6, 47.1], "maxzoom": 11, "sizeEstimateMb": 540 },
+    { "id": "mexico", "name": "Mexico", "group": "americas", "bbox": [-118.4, 14.5, -86.7, 32.7], "maxzoom": 10, "sizeEstimateMb": 560 },
+    { "id": "guatemala", "name": "Guatemala", "group": "americas", "bbox": [-92.3, 13.7, -88.2, 17.9], "maxzoom": 12, "sizeEstimateMb": 130 },
+    { "id": "colombia", "name": "Colombia", "group": "americas", "bbox": [-79.1, -4.3, -66.8, 13.5], "maxzoom": 10, "sizeEstimateMb": 470 },
+    { "id": "peru", "name": "Peru", "group": "americas", "bbox": [-81.4, -18.4, -68.6, 0.1], "maxzoom": 10, "sizeEstimateMb": 430 },
+    { "id": "philippines", "name": "Philippines", "group": "asia-pacific", "bbox": [116.9, 4.5, 126.6, 21.2], "maxzoom": 11, "sizeEstimateMb": 360 },
+    { "id": "japan", "name": "Japan", "group": "asia-pacific", "bbox": [122.9, 24.2, 145.9, 45.6], "maxzoom": 10, "sizeEstimateMb": 580 },
+    { "id": "india", "name": "India", "group": "asia-pacific", "bbox": [68.1, 6.5, 97.4, 35.7], "maxzoom": 9, "sizeEstimateMb": 520 },
+    { "id": "australia", "name": "Australia", "group": "asia-pacific", "bbox": [112.9, -43.7, 153.7, -10.0], "maxzoom": 9, "sizeEstimateMb": 520 },
+    { "id": "new-zealand", "name": "New Zealand", "group": "asia-pacific", "bbox": [166.3, -47.3, 178.6, -34.1], "maxzoom": 11, "sizeEstimateMb": 180 },
+    { "id": "kenya", "name": "Kenya", "group": "africa", "bbox": [33.9, -4.7, 41.9, 5.1], "maxzoom": 11, "sizeEstimateMb": 250 },
+    { "id": "nigeria", "name": "Nigeria", "group": "africa", "bbox": [2.6, 4.2, 14.7, 13.9], "maxzoom": 10, "sizeEstimateMb": 330 }
+  ]
+}

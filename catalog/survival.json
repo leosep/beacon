@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 1,
+  "groups": {
+    "start": "Prepare and decide",
+    "aid": "First aid",
+    "basics": "Water, food and home",
+    "events": "Disasters"
+  },
+  "guides": [
+    {
+      "id": "first-hour",
+      "group": "start",
+      "name": "The first hour",
+      "summary": "What to do, in order, when something serious has just happened.",
+      "steps": [
+        "Stop and look. Get away from immediate danger: fire, gas smell, rising water, loose cables, unstable walls.",
+        "Check the people around you. Treat heavy bleeding and breathing problems first.",
+        "Call for help while the network still works. If calls fail, send a text message; it often gets through.",
+        "Turn off gas only if you smell it or the authorities say so. Turn off electricity if there is water or damage.",
+        "Fill the bathtub, pots and bottles with tap water while it still runs.",
+        "Turn on a radio for official information. Charge every phone.",
+        "Decide: stay or leave. Stay if the building is sound and nobody tells you to go. Leave early if the danger is coming toward you.",
+        "Write down the time, what happened and what you decided. Tell someone outside the area."
+      ],
+      "more": [
+        "A useful order of priorities: safety and air, bleeding, shelter from heat or cold, water, information, then food. Healthy adults can manage without food far longer than without water."
+      ],
+      "never": [
+        "Do not light a flame or touch a switch where you smell gas."
+      ],
+      "help": "",
+      "links": [
+        {
+          "label": "Family plan",
+          "href": "#/survival?tab=plan"
+        },
+        {
+          "label": "Frequencies",
+          "href": "#/radio?tab=frequencies"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "water",
+      "group": "basics",
+      "name": "Safe drinking water",
+      "summary": "How to store, filter, boil and disinfect water.",
+      "image": "water-filter.svg",
+      "imageAlt": "Four stages: settle, filter, boil or bleach, store closed",
+      "steps": [
+        "Store at least 4 liters (1 gallon) per person per day. In great heat people can need twice as much.",
+        "Choose the clearest source. Rain, tap and stored water come first; streams and lakes after that.",
+        "Let cloudy water settle, then pour it through a clean cloth or a coffee filter.",
+        "Best: bring it to a rolling boil for 1 minute. Above 1,000 meters, boil for 3 minutes. Let it cool covered.",
+        "If you cannot boil: use plain, unscented household bleach. For each liter add 2 drops; for 4 liters (1 gallon) add 8 drops of 6 % bleach or 6 drops of 8.25 % bleach. Double this if the water is cloudy, colored or very cold.",
+        "Stir and wait 30 minutes. It should smell slightly of chlorine. If not, repeat the dose and wait 15 more minutes.",
+        "Keep it in clean, closed containers with a date. Replace home-stored water every six months."
+      ],
+      "more": [
+        "Hidden water at home: the water heater, once it is off and cool, melted ice cubes and canned vegetables."
+      ],
+      "never": [
+        "Boiling and bleach do not remove fuel, pesticides, metals or salt. Do not drink water that smells of fuel or comes from near factories, or sea water.",
+        "Never use scented, colored or gel bleach, or bleach with added cleaners. Never mix bleach with other cleaners."
+      ],
+      "help": "Someone has diarrhea with blood, or shows signs of dehydration.",
+      "links": [
+        {
+          "label": "Bleach calculator",
+          "href": "#/survival?tab=calculators"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Emergency disinfection of drinking water, US EPA",
+          "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+        },
+        {
+          "name": "Water, Ready.gov",
+          "url": "https://www.ready.gov/water"
+        }
+      ]
+    },
+    {
+      "id": "bleeding",
+      "group": "aid",
+      "name": "Heavy bleeding",
+      "summary": "Press hard and do not let go.",
+      "steps": [
+        "Call for help. Put on gloves or use a clean plastic bag if you have one.",
+        "Press firmly on the wound with a clean cloth and both hands. Keep pressing until the bleeding stops. If blood soaks through, add more cloth on top; do not lift the first one.",
+        "If an arm or leg keeps bleeding heavily despite pressure, use a tourniquet. Place it 5 to 7.5 cm (2 to 3 inches) above the wound, toward the body, never on a joint. Place it over clothing or padding.",
+        "Tighten it until the bleeding stops. Write down the time.",
+        "Lay the person down and keep them warm. Watch their breathing."
+      ],
+      "more": [],
+      "never": [
+        "Do not pull out an object that is stuck in the wound. Press beside it.",
+        "Do not loosen a tourniquet once it is on. Leave that to a professional."
+      ],
+      "help": "Always. Blood that spurts, pools or does not stop is life-threatening.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Bleeding, MedlinePlus",
+          "url": "https://medlineplus.gov/ency/article/000045.htm"
+        }
+      ]
+    },
+    {
+      "id": "cpr",
+      "group": "aid",
+      "name": "No breathing: CPR for adults",
+      "summary": "Pump the chest hard and fast until help arrives.",
+      "steps": [
+        "Check that the place is safe. Shake the shoulders and shout.",
+        "If the person does not respond and is not breathing normally, send someone for help and for a defibrillator.",
+        "Lay them on their back on a firm surface. Put the heel of one hand on the center of the chest and the other hand on top.",
+        "Press down about 5 cm (2 inches), 100 to 120 times a minute. Let the chest rise fully each time.",
+        "If you are trained: after 30 compressions, tilt the head back, lift the chin and give 2 breaths. Pause for less than 10 seconds.",
+        "If you are not trained or prefer not to, keep pressing without breaths.",
+        "Change places every two minutes if someone can help. Go on until the person breathes, help arrives or you cannot continue."
+      ],
+      "more": [
+        "Children and babies need a different technique. Take a course: it is the best hour you can invest."
+      ],
+      "never": [
+        "Do not stop to look for a pulse if you are not trained."
+      ],
+      "help": "Always, and at once.",
+      "links": [],
+      "sources": [
+        {
+          "name": "CPR for adults, MedlinePlus",
+          "url": "https://medlineplus.gov/ency/article/000013.htm"
+        }
+      ]
+    },
+    {
+      "id": "choking",
+      "group": "aid",
+      "name": "Choking",
+      "summary": "For adults and children over one year.",
+      "steps": [
+        "Ask: are you choking? If they can speak or cough strongly, let them cough and stay with them.",
+        "If they cannot breathe, speak or cough: bend them forward and give 5 firm blows between the shoulder blades with the heel of your hand.",
+        "If that does not work, stand behind them. Place a fist just above the navel, hold it with the other hand and pull sharply inward and upward 5 times.",
+        "Repeat 5 blows and 5 thrusts until the object comes out.",
+        "If they lose consciousness, lower them to the floor, call for help and start CPR."
+      ],
+      "more": [],
+      "never": [
+        "Do not use abdominal thrusts on babies. For pregnant women and very large people, press on the chest instead."
+      ],
+      "help": "The person cannot breathe or loses consciousness. Also afterwards, if abdominal thrusts were used.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Choking, MedlinePlus",
+          "url": "https://medlineplus.gov/ency/article/000049.htm"
+        }
+      ]
+    },
+    {
+      "id": "burns",
+      "group": "aid",
+      "name": "Burns",
+      "summary": "Cool with running water for 20 minutes.",
+      "steps": [
+        "Move the person away from the heat. Remove clothing and jewelry near the burn, unless they are stuck to the skin.",
+        "Cool the burn under cool running water for 20 minutes. Start at once; it still helps within 3 hours.",
+        "Without running water, use bottled water or a wet towel.",
+        "Keep the rest of the body warm.",
+        "Lay a sheet of cling film over the burn. Do not wrap it around."
+      ],
+      "more": [],
+      "never": [
+        "No butter, oil, cream, ice or sticky plasters.",
+        "Do not burst blisters."
+      ],
+      "help": "The burn is large or deep, on the face, hands or genitals, or was caused by chemicals or electricity.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Burns and scalds, NHS",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+        }
+      ]
+    },
+    {
+      "id": "dehydration",
+      "group": "aid",
+      "name": "Diarrhea and dehydration",
+      "summary": "Replace water and salts. After a disaster this can kill, children above all.",
+      "steps": [
+        "Give a packet of oral rehydration salts in the amount of safe water shown on the packet. Small sips, often.",
+        "No packets? Mix 6 level teaspoons of sugar and half a level teaspoon of salt into exactly 1 liter of safe water. Measure with care and stir until clear.",
+        "Keep going even if the person vomits: wait ten minutes, then continue more slowly.",
+        "Keep breastfeeding babies. Offer food as soon as they want it.",
+        "Wash hands with soap after every toilet visit and before preparing food.",
+        "Watch for danger signs every few hours and write them down."
+      ],
+      "more": [
+        "Danger signs: very sleepy, sunken eyes, cannot drink or drinks poorly, or a pinch of skin that takes two seconds or longer to flatten.",
+        "Store at least ten packets per person. They are cheap and weigh almost nothing."
+      ],
+      "never": [
+        "Never add more salt. Too much is dangerous, especially for children.",
+        "Ask a health professional first for babies, small children and people with diabetes, if one can be reached."
+      ],
+      "help": "There are danger signs, blood in the stool or diarrhea that does not end.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Diarrhoeal disease, World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "name": "Dehydration, Healthdirect Australia",
+          "url": "https://www.healthdirect.gov.au/dehydration"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "group": "aid",
+      "name": "Heat",
+      "summary": "Heat stroke is an emergency: cool first, ask later.",
+      "steps": [
+        "Suspect heat stroke in anyone who is hot and confused, slurs words, collapses or has seizures. Body temperature can pass 41 °C within 10 to 15 minutes.",
+        "Call for help. Move them into the shade and take off outer clothing.",
+        "Cool them fast: cold water over the whole body or an ice bath if possible, wet cloths and a fan if not. Stay with them.",
+        "For heat exhaustion (heavy sweating, headache, nausea, weakness): cool place, rest, cold cloths and frequent sips of water.",
+        "Prevent it: work early and late, drink before you feel thirsty, and check on old people and children."
+      ],
+      "more": [],
+      "never": [
+        "Give nothing to drink to someone who is confused or unconscious."
+      ],
+      "help": "Always for heat stroke, and for heat exhaustion that does not improve.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Heat-related illnesses, CDC NIOSH",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "group": "aid",
+      "name": "Cold and hypothermia",
+      "summary": "A body temperature below 35 °C (95 °F) is an emergency.",
+      "steps": [
+        "Signs: strong shivering, clumsiness, slurred speech, confusion, great tiredness. Shivering may stop when it gets worse.",
+        "Move the person somewhere dry and out of the wind. Take off wet clothes.",
+        "Warm the center of the body first: chest, neck, head and groin. Use dry blankets and skin contact.",
+        "If they are fully awake, give warm, sweet drinks.",
+        "At home, live in one small room. Hang blankets over windows and doors and put insulation under the beds.",
+        "Wear several loose, dry layers and a hat."
+      ],
+      "more": [],
+      "never": [
+        "No alcohol. Do not rub arms and legs, and do not use very hot water.",
+        "No grill, camp stove or generator indoors: the fumes kill without warning."
+      ],
+      "help": "Always when temperature is below 35 °C or the person is confused.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Winter weather, Ready.gov",
+          "url": "https://www.ready.gov/winter-weather"
+        }
+      ]
+    },
+    {
+      "id": "power-cut-food",
+      "group": "basics",
+      "name": "Food in a power cut",
+      "summary": "What to eat first and what to throw away.",
+      "steps": [
+        "Keep the doors closed. A refrigerator keeps food safe for 4 hours; a full freezer for 48 hours, a half-full one for 24 hours.",
+        "Eat first what is in the refrigerator, then the freezer, then dry and canned food.",
+        "After 4 hours without power or ice, throw out meat, fish, eggs, milk, cut fruit and leftovers.",
+        "Throw out thawed food that has been warmer than 4 °C (40 °F).",
+        "Throw out food touched by flood water, and cans that bulge, leak or are badly dented."
+      ],
+      "more": [],
+      "never": [
+        "Never taste food to find out whether it is safe."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "Keep food safe after a disaster, CDC",
+          "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html"
+        }
+      ]
+    },
+    {
+      "id": "food-storage",
+      "group": "basics",
+      "name": "Food stores",
+      "summary": "Build a reserve little by little, from what you already eat.",
+      "steps": [
+        "Start with three days, then two weeks, then more. Buy one or two extra items each time you shop.",
+        "Count about 2,000 kilocalories per adult and day, more for hard work.",
+        "Good basics: rice, beans, lentils, oats, pasta, oil, sugar, salt, canned fish and vegetables, peanut butter and powdered milk.",
+        "Include food that needs no cooking and little water, a manual can opener, and what babies, sick people and pets need.",
+        "Store it cool, dry and dark, off the floor, in containers closed against insects and mice.",
+        "Write the date on everything. Put new items behind and use the oldest first. Record them in the inventory."
+      ],
+      "more": [
+        "Home canning: meat, fish, beans and most vegetables need a pressure canner, because an open pot cannot destroy botulism spores. Boil such food for 10 minutes before you taste it, plus 1 minute for every 300 meters above 300 meters of altitude."
+      ],
+      "never": [],
+      "help": "",
+      "links": [
+        {
+          "label": "Inventory",
+          "href": "#/survival?tab=supplies"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Home-canned foods, CDC",
+          "url": "https://www.cdc.gov/botulism/prevention/home-canned-foods.html"
+        }
+      ]
+    },
+    {
+      "id": "sanitation",
+      "group": "basics",
+      "name": "Toilet, washing and waste",
+      "summary": "Disease from poor hygiene can harm more people than the event itself.",
+      "steps": [
+        "If the drains work, pour a bucket of non-drinking water into the bowl to flush.",
+        "If they do not: put a strong bag in a bucket with a lid. After each use, cover with sawdust, ash, soil or cat litter. Close it firmly.",
+        "Outdoors, dig a pit at least half a meter deep and at least 30 meters from any well or water. Cover with soil after each use.",
+        "Wash hands with soap and safe water after the toilet and before food. Without them, use hand sanitizer with at least 60 % alcohol.",
+        "Clean dirty surfaces with 1 part household bleach in 9 parts water. Open the windows and wear gloves.",
+        "Keep toilet, kitchen and sick people apart. Burn or bury waste away from water and homes."
+      ],
+      "more": [],
+      "never": [
+        "Do not flush if sewage comes up or the pipes are damaged.",
+        "Never mix bleach with ammonia, acids or other cleaners: the gas is poisonous."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "How to prevent cholera, CDC",
+          "url": "https://www.cdc.gov/cholera/prevention/"
+        }
+      ]
+    },
+    {
+      "id": "carbon-monoxide",
+      "group": "basics",
+      "name": "Generators, stoves and fumes",
+      "summary": "Carbon monoxide has no smell and kills people in their sleep.",
+      "steps": [
+        "Run generators outdoors only, more than 6 meters (20 feet) from windows, doors and vents.",
+        "Never use a grill, camp stove or generator indoors, in a garage or in a tent, not even with open windows.",
+        "Put a battery-powered alarm near every place where people sleep.",
+        "Headache, dizziness, weakness, nausea or confusion in several people at once: get everyone out into fresh air immediately and call for help.",
+        "Let a generator cool before you refuel it. Keep fuel outside in approved containers."
+      ],
+      "more": [],
+      "never": [
+        "Never connect a generator to a wall socket. It can kill people working on the lines."
+      ],
+      "help": "Anyone has symptoms. They can become unconscious within minutes.",
+      "links": [],
+      "sources": [
+        {
+          "name": "Carbon monoxide poisoning basics, CDC",
+          "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+        }
+      ]
+    },
+    {
+      "id": "kit",
+      "group": "start",
+      "name": "Emergency bag",
+      "summary": "One bag per person, ready at the door.",
+      "steps": [
+        "Water and food for three days, with a manual can opener.",
+        "First aid kit, personal medicines, glasses and copies of prescriptions.",
+        "Flashlight, battery or hand-crank radio, spare batteries, power bank and cables.",
+        "Whistle, dust mask, knife or multi-tool, plastic sheet, strong tape, garbage bags and lighter.",
+        "Warm clothes, rain protection, strong shoes and a blanket.",
+        "Copies of documents, small cash, a paper map and the printed family plan.",
+        "Soap, wet wipes, toilet paper and menstrual products.",
+        "Check it twice a year. Children grow, and food and medicines expire."
+      ],
+      "more": [
+        "Weigh it. Most people cannot walk far with more than about a fifth of their own weight."
+      ],
+      "never": [],
+      "help": "",
+      "links": [
+        {
+          "label": "Checklist",
+          "href": "#/survival?tab=supplies"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Build a kit, Ready.gov",
+          "url": "https://www.ready.gov/kit"
+        }
+      ]
+    },
+    {
+      "id": "evacuate",
+      "group": "start",
+      "name": "When you have to leave",
+      "summary": "Leaving early is almost always safer than leaving late.",
+      "steps": [
+        "Leave as soon as the authorities say so, or earlier if you need more time.",
+        "Take the emergency bags, medicines, documents, phones and pets.",
+        "Turn off electricity and gas if you were told to, close the windows and lock the door.",
+        "Leave a note with the time, who is with you and where you are going.",
+        "Use the route you agreed on. Keep a second one in case roads are blocked.",
+        "Go to the meeting place. Tell your contact outside the area that you are safe."
+      ],
+      "more": [],
+      "never": [
+        "Do not drive through water or around barriers.",
+        "Do not go back before it is declared safe."
+      ],
+      "help": "",
+      "links": [
+        {
+          "label": "Family plan",
+          "href": "#/survival?tab=plan"
+        },
+        {
+          "label": "Offline maps",
+          "href": "#/maps"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Make a plan, Ready.gov",
+          "url": "https://www.ready.gov/plan"
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "group": "basics",
+      "name": "Shelter",
+      "summary": "Keep dry, off the ground and out of the wind.",
+      "steps": [
+        "Your own home, if it is sound, is the best shelter. Then a car, then a tent, then something improvised.",
+        "Outdoors, choose high, flat ground. Stay away from riverbeds, dead trees, cliffs and power lines.",
+        "Tie a rope between two trees, hang a tarp or plastic sheet over it and hold the edges down with stones. Point the low side to the wind.",
+        "Make it small. A small space is warmed by your body.",
+        "Put at least a hand of dry leaves, branches or cardboard under you. The ground takes more heat than the air.",
+        "Keep fires outside, downwind and small, with water or soil next to them."
+      ],
+      "more": [],
+      "never": [
+        "Do not enter a building with new cracks, leaning walls or a smell of gas."
+      ],
+      "help": "",
+      "links": [],
+      "sources": []
+    },
+    {
+      "id": "signals",
+      "group": "start",
+      "name": "Calling for help",
+      "summary": "How to be found when phones do not work.",
+      "steps": [
+        "Stay where you are if someone knows your plans. People who stay put are found sooner.",
+        "Three of anything means help: three whistles, three shouts, three fires, three flashes. Pause one minute and repeat.",
+        "By day, flash a mirror or shiny lid toward aircraft and hills. By night, use a flashlight.",
+        "Lay out a large SOS or an X with cloth, stones or branches in the open.",
+        "Try a text message from a higher place. Then turn the phone off to save the battery, and try again every hour.",
+        "Under rubble: cover your mouth, tap on a pipe or wall and shout only when you hear people."
+      ],
+      "more": [],
+      "never": [],
+      "help": "",
+      "links": [
+        {
+          "label": "Frequencies",
+          "href": "#/radio?tab=frequencies"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "community",
+      "group": "basics",
+      "name": "Neighbors and safety",
+      "summary": "People who organize together do better than people alone.",
+      "steps": [
+        "Get to know your neighbors now. Write down who has medical skills, tools, a well, a vehicle or a radio, and who will need help.",
+        "Meet once a day at a fixed time. Share information, tasks and risks.",
+        "Share the work: water, food, care of the sick, children, repairs and night watch.",
+        "Lock doors, keep lights low at night and keep supplies out of sight. Do not talk about how much you have.",
+        "Avoid conflict. Give way, leave and warn others. Belongings can be replaced.",
+        "Check news with two independent sources before you act on it or repeat it.",
+        "Watch for exhaustion. Make sure everyone sleeps, eats and has breaks."
+      ],
+      "more": [
+        "Children cope better with simple, honest answers, routine and small tasks of their own.",
+        "Copy the most useful Beacon pages for your neighbors and share the Wi-Fi."
+      ],
+      "never": [],
+      "help": "",
+      "links": [],
+      "sources": []
+    },
+    {
+      "id": "documents",
+      "group": "start",
+      "name": "Documents and money",
+      "summary": "Prepare once and you can prove who you are later.",
+      "steps": [
+        "Copy identity documents, birth and marriage records, deeds, insurance, prescriptions and vaccination records.",
+        "Keep one paper set in a waterproof bag and one encrypted digital set on a USB drive.",
+        "Keep some cash in small notes. Cards and machines fail with the power.",
+        "Take pictures of your home and belongings for the insurance.",
+        "Write important phone numbers on paper. Almost nobody knows them by heart."
+      ],
+      "more": [],
+      "never": [],
+      "help": "",
+      "links": [
+        {
+          "label": "Family plan",
+          "href": "#/survival?tab=plan"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "growing",
+      "group": "basics",
+      "name": "Growing food",
+      "summary": "A small garden adds vitamins and calms the mind, but takes weeks.",
+      "steps": [
+        "Start with what grows quickly: radishes, lettuce, spinach and green onions, ready in about four to eight weeks.",
+        "For calories, plant potatoes, sweet potatoes, beans, maize, squash or cassava, depending on your climate.",
+        "Choose the sunniest place. Most vegetables want at least six hours of sun.",
+        "Mix compost into the soil. Buckets with holes work too.",
+        "Water early in the morning, at the roots.",
+        "Sow a little every two weeks, so that not everything ripens at once.",
+        "Let the best plants flower and keep their seeds dry, cool and labelled. Use seeds that are not hybrids."
+      ],
+      "more": [],
+      "never": [
+        "Never put fresh human waste on food plants.",
+        "Do not eat wild plants or mushrooms unless you know them for certain."
+      ],
+      "help": "",
+      "links": [],
+      "sources": []
+    },
+    {
+      "id": "earthquake",
+      "group": "events",
+      "name": "Earthquake",
+      "summary": "Drop, cover and hold on.",
+      "steps": [
+        "Drop to your hands and knees. Cover your head under a sturdy table and hold on until it stops.",
+        "Indoors, stay there. Keep away from windows and heavy furniture. Do not stand in doorways.",
+        "In bed, stay and protect your head with a pillow.",
+        "Outdoors, move into the open, away from buildings, trees and power lines.",
+        "While driving, stop away from bridges and stay in the car.",
+        "Afterwards expect more shocks. Leave damaged buildings. If you are on the coast, go to high ground at once."
+      ],
+      "more": [],
+      "never": [
+        "Do not use elevators."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "Earthquakes, Ready.gov",
+          "url": "https://www.ready.gov/earthquakes"
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "group": "events",
+      "name": "Flood",
+      "summary": "Go up, not through.",
+      "steps": [
+        "Leave at once if told to, or move to higher ground.",
+        "Stay out of moving water. 15 cm (6 inches) can knock you down and 30 cm (one foot) can carry away a car.",
+        "Keep off bridges over fast water.",
+        "Trapped inside, go to the highest level, but not into a closed attic. Signal from the roof only if you must.",
+        "Afterwards treat all flood water as sewage: gloves, boots, and throw away food it has touched."
+      ],
+      "more": [],
+      "never": [
+        "Do not walk, swim or drive through flood water.",
+        "Do not touch electrical equipment while wet or standing in water."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "Floods, Ready.gov",
+          "url": "https://www.ready.gov/floods"
+        },
+        {
+          "name": "Hurricanes, Ready.gov",
+          "url": "https://www.ready.gov/hurricanes"
+        }
+      ]
+    },
+    {
+      "id": "hurricane",
+      "group": "events",
+      "name": "Hurricane or cyclone",
+      "summary": "Hide from the wind, run from the water.",
+      "steps": [
+        "Learn now whether you live in an evacuation zone. If told to leave, leave immediately.",
+        "Days before: collect water, food, medicines, cash and fuel. Charge everything and clear the yard.",
+        "Close shutters or cover the windows with plywood.",
+        "During the wind, stay in a small inner room on the lowest floor that will not flood, without windows.",
+        "If the wind suddenly stops, it may be the eye. Stay inside; it returns from the other side.",
+        "Afterwards beware of fallen cables, flood water and generator fumes."
+      ],
+      "more": [],
+      "never": [
+        "Do not climb into a closed attic. Rising water can trap you."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "Hurricanes, Ready.gov",
+          "url": "https://www.ready.gov/hurricanes"
+        }
+      ]
+    },
+    {
+      "id": "wildfire",
+      "group": "events",
+      "name": "Wildfire",
+      "summary": "Leave early and protect your lungs.",
+      "steps": [
+        "Go as soon as the authorities say so, or when you feel unsafe.",
+        "Before the season, clear leaves, wood and dry plants within at least 10 meters (30 feet) of the house.",
+        "Wear long cotton clothes, closed shoes and an N95 mask.",
+        "If you stay, close one room against outside air and use an air cleaner there.",
+        "If you are trapped in a car, park away from plants, close everything, lie below the windows and cover yourself."
+      ],
+      "more": [],
+      "never": [
+        "Do not wait to see the flames before you leave."
+      ],
+      "help": "",
+      "links": [],
+      "sources": [
+        {
+          "name": "Wildfires, Ready.gov",
+          "url": "https://www.ready.gov/wildfires"
+        }
+      ]
+    },
+    {
+      "id": "radiation",
+      "group": "events",
+      "name": "Nuclear or radiation emergency",
+      "summary": "Get inside, stay inside, stay tuned.",
+      "steps": [
+        "Go into the nearest solid building at once. The basement or the center of a large building protects best.",
+        "Close windows and doors. Turn off fans, air conditioning and heating that bring in outside air.",
+        "Stay for at least 24 hours, unless there is an immediate danger or the authorities say otherwise.",
+        "If you were outside: take off the outer clothes, which removes most of the dust. Put them in a bag, away from people.",
+        "Wash with soap and plenty of water. Do not scratch the skin and do not use hair conditioner.",
+        "Eat and drink only what was inside or in sealed containers. Wipe those with a damp cloth first.",
+        "Listen to the radio for instructions."
+      ],
+      "more": [],
+      "never": [
+        "Do not go outside to fetch family. Schools and workplaces shelter people too.",
+        "Do not take iodine tablets unless the authorities tell you to."
+      ],
+      "help": "",
+      "links": [
+        {
+          "label": "Frequencies",
+          "href": "#/radio?tab=frequencies"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Radiation emergencies, Ready.gov",
+          "url": "https://www.ready.gov/radiation"
+        }
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "water-4-liters-per-person-and-day",
+      "name": "Water, 4 liters per person and day"
+    },
+    {
+      "id": "food-that-needs-no-cooking",
+      "name": "Food that needs no cooking"
+    },
+    {
+      "id": "manual-can-opener",
+      "name": "Manual can opener"
+    },
+    {
+      "id": "first-aid-kit",
+      "name": "First aid kit"
+    },
+    {
+      "id": "personal-medicines",
+      "name": "Personal medicines"
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "name": "Oral rehydration salts"
+    },
+    {
+      "id": "flashlight-and-spare-batteries",
+      "name": "Flashlight and spare batteries"
+    },
+    {
+      "id": "battery-or-hand-crank-radio",
+      "name": "Battery or hand-crank radio"
+    },
+    {
+      "id": "power-bank-and-cables",
+      "name": "Power bank and cables"
+    },
+    {
+      "id": "whistle",
+      "name": "Whistle"
+    },
+    {
+      "id": "dust-masks",
+      "name": "Dust masks"
+    },
+    {
+      "id": "knife-or-multi-tool",
+      "name": "Knife or multi-tool"
+    },
+    {
+      "id": "plastic-sheet-and-strong-tape",
+      "name": "Plastic sheet and strong tape"
+    },
+    {
+      "id": "garbage-bags-and-bucket-with-lid",
+      "name": "Garbage bags and bucket with lid"
+    },
+    {
+      "id": "soap-and-wipes",
+      "name": "Soap and wipes"
+    },
+    {
+      "id": "unscented-bleach-and-a-dropper",
+      "name": "Unscented bleach and a dropper"
+    },
+    {
+      "id": "lighter-and-waterproof-matches",
+      "name": "Lighter and waterproof matches"
+    },
+    {
+      "id": "warm-clothes-and-rain-protection",
+      "name": "Warm clothes and rain protection"
+    },
+    {
+      "id": "blankets",
+      "name": "Blankets"
+    },
+    {
+      "id": "paper-map-of-the-area",
+      "name": "Paper map of the area"
+    },
+    {
+      "id": "copies-of-documents",
+      "name": "Copies of documents"
+    },
+    {
+      "id": "cash-in-small-notes",
+      "name": "Cash in small notes"
+    },
+    {
+      "id": "printed-family-plan",
+      "name": "Printed family plan"
+    },
+    {
+      "id": "carbon-monoxide-alarm",
+      "name": "Carbon monoxide alarm"
+    },
+    {
+      "id": "fire-extinguisher",
+      "name": "Fire extinguisher"
+    },
+    {
+      "id": "needs-of-babies-sick-people-and-pets",
+      "name": "Needs of babies, sick people and pets"
+    }
+  ]
+}

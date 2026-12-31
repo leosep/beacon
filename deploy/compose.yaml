@@ -1,0 +1,55 @@
+# Installed as /opt/beacon/compose.yaml. Values come from /opt/beacon/.env.
+name: beacon
+
+services:
+  admin:
+    build:
+      context: /opt/beacon/source
+      dockerfile: deploy/Dockerfile
+    image: beacon-admin:local
+    pull_policy: never
+    container_name: beacon_admin
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 20s
+    ports:
+      - "${BEACON_BIND:-0.0.0.0}:${BEACON_PORT:-8080}:8080"
+    environment:
+      BEACON_PORT: "8080"
+      BEACON_PROFILE: ${BEACON_PROFILE:-auto}
+      BEACON_SETUP_CODE: ${BEACON_SETUP_CODE:-}
+      BEACON_JOBS_CONCURRENCY: ${BEACON_JOBS_CONCURRENCY:-2}
+      BEACON_MAP_THREADS: ${BEACON_MAP_THREADS:-2}
+      BEACON_ALLOWED_HOSTS: ${BEACON_ALLOWED_HOSTS:-}
+      BEACON_TRUST_PROXY: ${BEACON_TRUST_PROXY:-}
+      BEACON_TLS_CERT: ${BEACON_TLS_CERT:-}
+      BEACON_TLS_KEY: ${BEACON_TLS_KEY:-}
+      BEACON_UPDATE_MANIFEST_URL: ${BEACON_UPDATE_MANIFEST_URL:-}
+      TZ: ${TZ:-UTC}
+    volumes:
+      # The path must be the same inside and outside: Beacon passes it to Docker for app folders.
+      - /opt/beacon:/opt/beacon
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks: [beacon]
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop: [ALL]
+    # Needed to read and hand over files that apps create under other user ids.
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: ${BEACON_ADMIN_MEM_LIMIT:-1g}
+    cpus: ${BEACON_ADMIN_CPUS_LIMIT:-2.0}
+    pids_limit: 256
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+networks:
+  beacon:
+    name: beacon
+    # Created by the installer, so that apps keep it when this container is rebuilt.
+    external: true

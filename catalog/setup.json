@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "profiles": {
+    "pi3": {
+      "label": "Raspberry Pi 3 (1 GB RAM)",
+      "summary": "Lean and responsive. One medium app at a time, no local AI models, small offline packs.",
+      "apps": [
+        "kiwix",
+        "flatnotes",
+        "cyberchef"
+      ],
+      "resources": [
+        "care-pocket",
+        "home-pocket"
+      ],
+      "warnings": [
+        "AI Assistant and Jellyfin are not recommended on a Pi 3.",
+        "Use a 64-bit Raspberry Pi OS and a good quality microSD card or USB SSD.",
+        "Enable 2 GB of swap before installing large apps or downloading big libraries."
+      ]
+    },
+    "pi4": {
+      "label": "Raspberry Pi 4 (2-8 GB RAM)",
+      "summary": "The recommended Beacon profile. Add the AI Assistant on 4 GB or 8 GB boards with small models.",
+      "apps": [
+        "kiwix",
+        "flatnotes",
+        "cyberchef",
+        "it-tools",
+        "stirling-pdf"
+      ],
+      "resources": [
+        "care-pocket",
+        "home-pocket"
+      ],
+      "warnings": [
+        "On a 2 GB Pi 4, skip the AI Assistant or use a 1B model only.",
+        "Jellyfin works best on an 8 GB Pi 4 with direct-play media.",
+        "Use a USB SSD for libraries over 8 GB."
+      ]
+    },
+    "generic": {
+      "label": "Generic Linux host (x86_64 or ARM64)",
+      "summary": "Everything in the catalog is enabled, including local AI and optional heavy media apps.",
+      "apps": [
+        "kiwix",
+        "flatnotes",
+        "cyberchef",
+        "ollama",
+        "it-tools"
+      ],
+      "resources": [
+        "care-pocket",
+        "home-pocket"
+      ],
+      "warnings": [
+        "AI models need roughly as much free RAM as their download size.",
+        "Review the resource requirements on every app card before installing."
+      ]
+    }
+  }
+}

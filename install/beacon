@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Command-line tool for the device that runs Beacon.
+set -euo pipefail
+here="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+# shellcheck source=install/common.sh
+. "$here/common.sh"
+
+usage() {
+  cat <<'TEXT'
+Usage: sudo beacon COMMAND
+
+  status              Show whether Beacon and its apps are running
+  logs                Follow the log (Ctrl+C to stop)
+  start | stop | restart
+  update              Install the newest version of Beacon
+  backup [--full]     Create a backup; --full includes library, maps and app data
+  restore FILE        Restore a backup
+  radio-setup         Free an RTL-SDR radio receiver from the TV driver of the system
+  setup-code          Show the code for creating the first password
+  reset-password      Forget the password and show a new setup code
+  uninstall [--purge] Remove Beacon; --purge also deletes all content
+  version
+TEXT
+}
+
+password_set() { [ -f "$HOME_DIR/data/auth.json" ] && grep -q '"hash"' "$HOME_DIR/data/auth.json"; }
+
+reset_password() {
+  confirm "Forget the administrator password and sign everyone out?" || exit 1
+  take_lock
+  compose stop admin
+  rm -f "$HOME_DIR/data/auth.json" "$HOME_DIR/data/auth.json.bak"
+  env_set BEACON_SETUP_CODE "$(new_setup_code)"
+  compose up -d --no-build
+  echo "Open Beacon in a browser and enter this setup code: $(env_get BEACON_SETUP_CODE)"
+}
+
+# The kernel takes RTL-SDR sticks for TV tuners, and then no radio app can open them.
+radio_setup() {
+  local link failed=0
+  printf '# Written by Beacon: keeps RTL-SDR receivers free for radio apps.\nblacklist dvb_usb_rtl28xxu\n' > "$RADIO_CONF"
+  chmod 0644 "$RADIO_CONF"
+  for link in /sys/bus/usb/drivers/dvb_usb_rtl28xxu/*:*; do
+    [ -e "$link" ] || continue
+    basename "$link" > /sys/bus/usb/drivers/dvb_usb_rtl28xxu/unbind || failed=1
+  done
+  if [ "$failed" -eq 1 ]; then echo "The setting is saved. Restart the device to finish."; else echo "The receiver is ready for radio apps. Start the app again in Beacon."; fi
+}
+
+main() {
+  local command="${1:-}"
+  [ "$#" -eq 0 ] || shift
+  case "$command" in
+    ''|-h|--help|help) usage; exit 0 ;;
+    version) cat "$SOURCE_DIR/VERSION"; exit 0 ;;
+    update|backup|restore|uninstall) exec "$here/${command}_beacon.sh" "$@" ;;
+  esac
+  need_root
+  need_installed
+  case "$command" in
+    status)
+      docker ps -a --filter network=beacon --format 'table {{.Names}}\t{{.Status}}'
+      if curl -fsSk --max-time 5 "$(health_url)" >/dev/null 2>&1; then echo "Beacon answers at $(health_url)"; else echo "Beacon does not answer."; exit 1; fi ;;
+    logs) compose logs -f --tail 100 admin ;;
+    start) compose up -d --no-build ;;
+    stop) compose stop admin ;;
+    # Recreates the container, so that changes in .env take effect.
+    restart) compose up -d --no-build --force-recreate ;;
+    radio-setup) radio_setup ;;
+    setup-code) if password_set; then echo "A password is already set. Forgot it? Run: sudo beacon reset-password"; else env_get BEACON_SETUP_CODE; fi ;;
+    reset-password) reset_password ;;
+    *) usage >&2; die "unknown command: $command" ;;
+  esac
+}
+
+main "$@"

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "embeddingModel": "nomic-embed-text",
+  "models": [
+    {
+      "name": "gemma3:270m",
+      "label": "Gemma 3 270M",
+      "description": "For devices with 1 GB of memory. Short, simple answers with frequent mistakes.",
+      "sizeMB": 280,
+      "minMemoryMB": 448,
+      "piClass": "pi3",
+      "tags": ["chat", "tiny", "pi3"]
+    },
+    {
+      "name": "llama3.2:1b",
+      "label": "Llama 3.2 1B",
+      "description": "Tiny general-purpose model. The safest choice for 4 GB Raspberry Pi 4 boards.",
+      "sizeMB": 1300,
+      "minMemoryMB": 1536,
+      "piClass": "pi4",
+      "recommended": true,
+      "tags": ["chat", "fast", "pi4"]
+    },
+    {
+      "name": "qwen2.5:1.5b",
+      "label": "Qwen 2.5 1.5B",
+      "description": "Small multilingual model with strong instruction following for its size.",
+      "sizeMB": 1000,
+      "minMemoryMB": 1536,
+      "piClass": "pi4",
+      "recommended": true,
+      "tags": ["chat", "multilingual", "pi4"]
+    },
+    {
+      "name": "llama3.2:3b",
+      "label": "Llama 3.2 3B",
+      "description": "Better answers and summaries. Comfortable on an 8 GB Pi 4, slower on 4 GB.",
+      "sizeMB": 2000,
+      "minMemoryMB": 3072,
+      "piClass": "pi4",
+      "recommended": true,
+      "tags": ["chat", "balanced", "pi4"]
+    },
+    {
+      "name": "qwen2.5:3b",
+      "label": "Qwen 2.5 3B",
+      "description": "Multilingual 3B model with good reasoning and summarization.",
+      "sizeMB": 1900,
+      "minMemoryMB": 3072,
+      "piClass": "pi4",
+      "tags": ["chat", "multilingual", "pi4"]
+    },
+    {
+      "name": "mistral:7b",
+      "label": "Mistral 7B",
+      "description": "Capable general model for x86_64 hosts and 16 GB+ machines. Too heavy for a Pi 4.",
+      "sizeMB": 4100,
+      "minMemoryMB": 6144,
+      "piClass": "x86",
+      "tags": ["chat", "quality", "x86"]
+    },
+    {
+      "name": "nomic-embed-text",
+      "label": "Nomic Embed Text",
+      "description": "Embedding model used to index your uploaded documents for knowledge search.",
+      "sizeMB": 275,
+      "minMemoryMB": 512,
+      "piClass": "pi3",
+      "recommended": true,
+      "tags": ["embeddings", "rag"]
+    }
+  ]
+}

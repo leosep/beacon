@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 1,
+  "priorities": {
+    "first": "Start here",
+    "useful": "Very useful",
+    "later": "When you can"
+  },
+  "guides": [
+    {
+      "id": "wifi-router",
+      "name": "Wi-Fi router",
+      "priority": "first",
+      "image": "wifi-router.svg",
+      "imageAlt": "Beacon joined by a network cable to a router, which serves phones and tablets by Wi-Fi",
+      "power": "5–12 W",
+      "summary": "Your own local network. Phones and computers open Beacon through it, even when there is no internet anywhere.",
+      "why": [
+        "A router works without a provider: it still connects the devices around it.",
+        "One router serves a house. A second one, or a longer cable, reaches a neighbor or a shelter."
+      ],
+      "choose": [
+        "Any working router with a network port, including an old one from a provider.",
+        "One that runs on 5 V or 12 V can be powered straight from a battery.",
+        "2.4 GHz reaches farther through walls than 5 GHz."
+      ],
+      "steps": [
+        {
+          "text": "Connect the router to power. Join one of its LAN ports to the network port of the Raspberry Pi. Leave the WAN or Internet port empty."
+        },
+        {
+          "text": "Connect a phone to the Wi-Fi name printed on the router and open its settings page, often 192.168.0.1 or 192.168.1.1."
+        },
+        {
+          "text": "Set a new administrator password, a Wi-Fi name such as Beacon and a Wi-Fi password with WPA2 or WPA3."
+        },
+        {
+          "text": "Find the Raspberry Pi in the list of connected devices and reserve its address, so that it never changes."
+        },
+        {
+          "text": "On a phone, open http:// followed by that address and :8080. Write the address and the Wi-Fi password on a card next to the router."
+        }
+      ],
+      "extra": [
+        {
+          "title": "No router? The Raspberry Pi can make the Wi-Fi",
+          "text": "Its range is short and it suits a few devices. Run these on the device while it is connected by cable, or you will lose the connection. Choose your own password. Phones then find Beacon at http://10.42.0.1:8080.",
+          "code": "sudo nmcli device wifi hotspot ifname wlan0 con-name beacon-wifi ssid Beacon password \"change-this-now\"\nsudo nmcli connection modify beacon-wifi connection.autoconnect yes"
+        }
+      ],
+      "check": "Unplug the internet cable of the house and open Beacon from a phone.",
+      "warnings": [
+        "Phones warn that this Wi-Fi has no internet. Choose to stay connected, and turn mobile data off if the page does not open."
+      ],
+      "links": []
+    },
+    {
+      "id": "backup-power",
+      "name": "Backup battery",
+      "priority": "first",
+      "image": "backup-power.svg",
+      "imageAlt": "Wall charger, battery, fuse, 5 volt converter and Beacon connected in a line",
+      "power": "Stores energy",
+      "summary": "Keeps Beacon and the router running through a power cut, and protects the memory card from sudden shutdowns.",
+      "why": [
+        "A sudden power loss can damage the files on a memory card.",
+        "A Raspberry Pi 4 with a small router uses about as much as one LED lamp, so a modest battery lasts many hours."
+      ],
+      "choose": [
+        "Easiest: a power station or power bank that can charge and supply at the same time, with 5 V and 3 A output.",
+        "For longer use: a 12 V LiFePO4 battery with built-in protection. It lasts for thousands of cycles.",
+        "A good 12 V to 5 V converter rated for at least 5 A."
+      ],
+      "steps": [
+        {
+          "text": "Add up the watts of everything that must stay on. Use the calculator on the Survival page to find the battery size."
+        },
+        {
+          "text": "Connect the charger to the battery, then the battery to the converter through a fuse close to the positive terminal."
+        },
+        {
+          "text": "Measure the converter output before connecting the Raspberry Pi. It should be close to 5.1 V."
+        },
+        {
+          "text": "Connect the Raspberry Pi and the router."
+        },
+        {
+          "text": "Check for low voltage. The answer should be throttled=0x0.",
+          "code": "vcgencmd get_throttled"
+        }
+      ],
+      "check": "Unplug the charger and note how many hours Beacon keeps running.",
+      "warnings": [
+        "Never connect 12 V to the Raspberry Pi directly; it is destroyed at once.",
+        "Do not charge lithium batteries below 0 °C, and never use a swollen or damaged one.",
+        "Charge lead-acid batteries in a ventilated place."
+      ],
+      "links": [
+        {
+          "label": "Battery calculator",
+          "href": "#/survival?tab=calculators"
+        }
+      ]
+    },
+    {
+      "id": "solar-power",
+      "name": "Solar panel",
+      "priority": "useful",
+      "image": "solar-power.svg",
+      "imageAlt": "Solar panel, charge controller, battery and Beacon, with the order in which to connect them",
+      "power": "Produces energy",
+      "summary": "Recharges the battery without fuel, for as long as the sun shines.",
+      "why": [
+        "It is quiet, needs no fuel and leaves no fumes.",
+        "The same system can charge phones, lamps and radios."
+      ],
+      "choose": [
+        "A 12 V panel. Work out the watts with the calculator, using your worst month.",
+        "A charge controller that has a setting for your battery type. MPPT gets more out of the panel than PWM.",
+        "Cable thick enough for the current, and a fuse for the battery."
+      ],
+      "steps": [
+        {
+          "text": "Set the controller to your battery type if it has that setting."
+        },
+        {
+          "text": "Connect the battery to the controller first, through a fuse."
+        },
+        {
+          "text": "Cover the panel and connect it to the controller. Check plus and minus twice."
+        },
+        {
+          "text": "Connect the 12 V to 5 V converter to the load output or to the battery through its own fuse."
+        },
+        {
+          "text": "Face the panel toward the equator, tilted about as many degrees as your latitude, without any shade. Fix it against wind."
+        }
+      ],
+      "check": "At noon the controller should show charging. In the evening the battery should be full on a clear day.",
+      "warnings": [
+        "Disconnect in the opposite order: panel first, battery last.",
+        "Even a little shade on one corner can cut most of the power."
+      ],
+      "links": [
+        {
+          "label": "Solar calculator",
+          "href": "#/survival?tab=calculators"
+        }
+      ]
+    },
+    {
+      "id": "usb-drive",
+      "name": "USB solid-state drive",
+      "priority": "first",
+      "image": "usb-drive.svg",
+      "imageAlt": "A solid-state drive on a blue USB 3 port of the Raspberry Pi",
+      "power": "2–4 W",
+      "summary": "Room for encyclopedias, maps and books, and much more durable than a memory card.",
+      "why": [
+        "A small memory card fills up with a single large collection.",
+        "Cards wear out from constant writing. A solid-state drive lasts longer and is several times faster."
+      ],
+      "choose": [
+        "A 250 GB to 1 TB solid-state drive in a USB 3 case.",
+        "Avoid spinning disks without their own power supply; they can draw too much from the board."
+      ],
+      "steps": [
+        {
+          "text": "Create a backup in Beacon under Settings and download it."
+        },
+        {
+          "text": "Write Raspberry Pi OS Lite (64-bit) to the drive with Raspberry Pi Imager. Everything on the drive is erased."
+        },
+        {
+          "text": "Turn the Raspberry Pi off, remove the memory card and connect the drive to a blue USB port. A Raspberry Pi 4 starts from it; an old board may need its firmware updated first."
+        },
+        {
+          "text": "Install Beacon and restore the backup."
+        },
+        {
+          "text": "Keep the memory card as a spare."
+        }
+      ],
+      "check": "The dashboard shows the size of the new drive as storage.",
+      "warnings": [
+        "If the drive disconnects at random, the power supply is usually too weak."
+      ],
+      "links": [
+        {
+          "label": "Raspberry Pi guide",
+          "href": "#/docs/raspberry-pi"
+        },
+        {
+          "label": "Backup and restore",
+          "href": "#/docs/backup-restore"
+        }
+      ]
+    },
+    {
+      "id": "radio-receiver",
+      "name": "Radio receiver (RTL-SDR)",
+      "priority": "useful",
+      "image": "radio-receiver.svg",
+      "imageAlt": "Antenna, cable, RTL-SDR stick, USB extension cable and Beacon connected in a line",
+      "power": "1.5 W",
+      "summary": "A USB stick that hears broadcast, aircraft, ships, amateurs and weather satellites.",
+      "why": [
+        "When phones and internet fail, radio is often the only source of news.",
+        "It only listens, so it cannot disturb rescue traffic."
+      ],
+      "choose": [
+        "An RTL-SDR with an R820T2, R828D or R860 tuner. It covers about 24 to 1766 MHz.",
+        "For shortwave, a model or adapter made for low frequencies.",
+        "An antenna for the band you want. It matters more than the receiver."
+      ],
+      "steps": [
+        {
+          "text": "Join the antenna to the stick, and the stick to the Raspberry Pi with a short USB extension. This keeps the noise of the board away."
+        },
+        {
+          "text": "Stop the system from using it as a TV tuner. Do this once.",
+          "code": "sudo beacon radio-setup"
+        },
+        {
+          "text": "Open the Radio page. It should say that the receiver is ready."
+        },
+        {
+          "text": "Install Radio Receiver and start with a strong FM station."
+        },
+        {
+          "text": "Place the antenna outside or at a window, as high as is safe."
+        }
+      ],
+      "check": "You hear a local FM station clearly.",
+      "warnings": [
+        "The stick gets warm; that is normal.",
+        "Keep antennas away from power lines, and unplug outdoor ones before a thunderstorm."
+      ],
+      "links": [
+        {
+          "label": "Radio page",
+          "href": "#/radio"
+        },
+        {
+          "label": "Antenna calculator",
+          "href": "#/radio?tab=antenna"
+        }
+      ]
+    },
+    {
+      "id": "mesh-radio",
+      "name": "Mesh radios",
+      "priority": "useful",
+      "image": "mesh-radio.svg",
+      "imageAlt": "Radios on hills relaying messages between two phones",
+      "power": "0.1–0.5 W each",
+      "summary": "Text messages between phones over several kilometers, without towers, internet or subscription.",
+      "why": [
+        "Each radio passes on the messages of the others, so every one added extends the reach.",
+        "They run for days on a small battery."
+      ],
+      "choose": [
+        "Boards made for Meshtastic, in the version for your region: 915 MHz in the Americas, 868 MHz in Europe.",
+        "At least three: two for people and one for a high place."
+      ],
+      "steps": [
+        {
+          "text": "Attach the antenna before you turn the radio on. Without it the radio can be damaged."
+        },
+        {
+          "text": "Install Meshtastic Web from the Apps page, or the Meshtastic app on a phone, while there is internet."
+        },
+        {
+          "text": "Connect to the radio and set the region of your country."
+        },
+        {
+          "text": "Give each radio a name and create a private channel with its own key. Share it with your group by QR code."
+        },
+        {
+          "text": "Put one radio as high as possible, with a small solar panel, to relay for everyone."
+        }
+      ],
+      "check": "Send a message between two phones in airplane mode with Bluetooth on.",
+      "warnings": [
+        "The default channel is public: anyone nearby can read it.",
+        "Meshtastic and MeshCore do not talk to each other. Choose one for the whole group."
+      ],
+      "links": [
+        {
+          "label": "Meshtastic Web",
+          "href": "#/app/meshtastic-web"
+        }
+      ]
+    },
+    {
+      "id": "two-way-radios",
+      "name": "Two-way radios",
+      "priority": "first",
+      "image": "two-way-radios.svg",
+      "imageAlt": "Two handheld radios talking directly on the same channel",
+      "power": "Own batteries",
+      "summary": "Voice between people nearby, with nothing in between that can fail.",
+      "why": [
+        "Anyone can learn to use them in five minutes.",
+        "They keep working when the phone network is overloaded."
+      ],
+      "choose": [
+        "Licence-free models approved in your country, such as FRS in the United States or PMR446 in Europe.",
+        "Models that take ordinary AA batteries as well as rechargeable ones.",
+        "For longer distances, an amateur radio licence and equipment. Study before you need it."
+      ],
+      "steps": [
+        {
+          "text": "Set the same channel and the same privacy code on every radio. The code only hides other people; it does not keep your talk secret."
+        },
+        {
+          "text": "Agree on a second channel in case the first is busy."
+        },
+        {
+          "text": "Agree on fixed times to listen, for example five minutes at every full hour, and save the batteries in between."
+        },
+        {
+          "text": "Walk through your area and mark on the map where contact is lost."
+        },
+        {
+          "text": "Write channels and times on the family plan and print it."
+        }
+      ],
+      "check": "Every person can call and answer without help.",
+      "warnings": [
+        "Real range among buildings is about 1 km, far less than the box says.",
+        "Some imported radios can transmit on police, aircraft or rescue channels. Never do that."
+      ],
+      "links": [
+        {
+          "label": "Frequencies",
+          "href": "#/radio?tab=frequencies"
+        },
+        {
+          "label": "Family plan",
+          "href": "#/survival?tab=plan"
+        }
+      ]
+    },
+    {
+      "id": "clock-gps",
+      "name": "Clock module and GPS",
+      "priority": "useful",
+      "image": "clock-gps.svg",
+      "imageAlt": "Satellites, a USB GPS receiver, Beacon and a clock module",
+      "power": "0.2 W",
+      "summary": "Keeps the right date and time without internet.",
+      "why": [
+        "A Raspberry Pi 4 has no clock of its own. After a power cut its date can be wrong, which confuses logs, expiry reminders and certificates.",
+        "A GPS also gives your position, for maps and for calling help."
+      ],
+      "choose": [
+        "Clock: a DS3231 module with a coin battery.",
+        "GPS: any USB receiver that Linux sees as a serial port."
+      ],
+      "steps": [
+        {
+          "text": "Turn the Raspberry Pi off. Join the clock to pin 1 (3.3 V), 3 (SDA), 5 (SCL) and 9 (ground)."
+        },
+        {
+          "text": "Turn on the clock module, then restart.",
+          "code": "echo \"dtoverlay=i2c-rtc,ds3231\" | sudo tee -a /boot/firmware/config.txt\nsudo reboot"
+        },
+        {
+          "text": "With the correct time set, store it in the module.",
+          "code": "sudo timedatectl set-local-rtc 0\nsudo apt install -y util-linux-extra\nsudo hwclock --systohc"
+        },
+        {
+          "text": "For GPS, install its tools while there is internet, then connect the receiver near a window.",
+          "code": "sudo apt install -y gpsd gpsd-clients"
+        },
+        {
+          "text": "See position and time. The first fix can take several minutes.",
+          "code": "cgps"
+        }
+      ],
+      "check": "Disconnect the network, turn the power off for ten minutes and see that the time is right after starting.",
+      "warnings": [
+        "Check the pins twice. A wrong connection can damage the board."
+      ],
+      "links": []
+    },
+    {
+      "id": "screens",
+      "name": "Phones, tablets and a screen",
+      "priority": "first",
+      "image": "screens.svg",
+      "imageAlt": "A computer, a tablet on a power bank and two phones opening Beacon",
+      "power": "2–10 W",
+      "summary": "The windows into Beacon. Old devices that you no longer use are good enough.",
+      "why": [
+        "Beacon needs only a browser: no app, no account.",
+        "Several cheap devices are safer than one good one."
+      ],
+      "choose": [
+        "Old phones or tablets with a working battery and a recent browser.",
+        "An e-reader, for long texts with very little energy.",
+        "A USB lamp, power bank and spare charging cables."
+      ],
+      "steps": [
+        {
+          "text": "Remove accounts and private data from old devices and update their browser while there is internet."
+        },
+        {
+          "text": "Connect them to the Wi-Fi and open the address of Beacon."
+        },
+        {
+          "text": "Add the page to the home screen."
+        },
+        {
+          "text": "Turn on airplane mode, then Wi-Fi. The battery lasts much longer."
+        },
+        {
+          "text": "Write the address of Beacon on the back of each device."
+        }
+      ],
+      "check": "Someone who has never used Beacon can open it and find the first aid guide.",
+      "warnings": [
+        "Do not store devices with an empty battery. About half full is best; recharge every few months."
+      ],
+      "links": []
+    },
+    {
+      "id": "spares",
+      "name": "Spare parts",
+      "priority": "first",
+      "image": "spares.svg",
+      "imageAlt": "A second board, memory card, power supply and cables in one box",
+      "power": "None",
+      "summary": "If the only memory card fails, everything is gone. A copy costs very little.",
+      "why": [
+        "The card and the power supply fail far more often than the board.",
+        "During a crisis nothing can be ordered."
+      ],
+      "choose": [
+        "A second memory card or drive, at least as large as the first.",
+        "A second power supply and cables, and if possible a second board of the same model."
+      ],
+      "steps": [
+        {
+          "text": "Create a full backup on the device.",
+          "code": "sudo beacon backup --full"
+        },
+        {
+          "text": "Copy it from /opt/beacon/backups to another drive."
+        },
+        {
+          "text": "Install Beacon on the spare card and restore the backup."
+        },
+        {
+          "text": "Start the board from the spare card once. A copy that was never tested is not a copy."
+        },
+        {
+          "text": "Label it with the date and repeat every few months."
+        }
+      ],
+      "check": "The device works from the spare card with the original one removed.",
+      "warnings": [
+        "Keep the spares in a different place, so that one fire or flood does not take both."
+      ],
+      "links": [
+        {
+          "label": "Backup and restore",
+          "href": "#/docs/backup-restore"
+        }
+      ]
+    },
+    {
+      "id": "printer",
+      "name": "Laser printer",
+      "priority": "later",
+      "image": "printer.svg",
+      "imageAlt": "Beacon, a laser printer and printed pages",
+      "power": "300–600 W while printing",
+      "summary": "Paper needs no battery. Print the most important pages now.",
+      "why": [
+        "Printed first aid, maps and contacts work when everything else has failed.",
+        "Toner does not dry out, unlike ink."
+      ],
+      "choose": [
+        "A simple black and white laser printer with network or USB.",
+        "Spare toner and paper in a dry bag."
+      ],
+      "steps": [
+        {
+          "text": "Connect the printer to the router, or to a computer by USB."
+        },
+        {
+          "text": "Open a guide on the Survival page and choose Print."
+        },
+        {
+          "text": "Print the family plan, first aid, water treatment and a map of your area."
+        },
+        {
+          "text": "Put the pages in plastic sleeves, one set at home and one in each emergency bag."
+        }
+      ],
+      "check": "Every emergency bag contains the printed plan.",
+      "warnings": [
+        "A laser printer draws a high peak current. Most small inverters and power stations cannot run it, so print while there is power."
+      ],
+      "links": [
+        {
+          "label": "Survival guides",
+          "href": "#/survival"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "name": "Protective box",
+      "priority": "later",
+      "image": "protection.svg",
+      "imageAlt": "A board with silica gel in a dry bag, inside a padded and closed metal box",
+      "power": "None",
+      "summary": "Protects the spare equipment against water, dust, shocks and strong electrical pulses.",
+      "why": [
+        "Moisture is the usual enemy of stored electronics.",
+        "A closed metal box also shields against lightning nearby and strong pulses. Unplugged small devices are at low risk; this is cheap extra insurance."
+      ],
+      "choose": [
+        "A metal box or ammunition can with a tight lid.",
+        "Zip bags, silica gel and cardboard or foam as padding."
+      ],
+      "steps": [
+        {
+          "text": "Put each device in a zip bag with silica gel."
+        },
+        {
+          "text": "Line the whole box with cardboard, so that nothing touches the metal."
+        },
+        {
+          "text": "Close the lid with full metal contact all around. Paint or rubber leaves a gap; conductive tape closes it."
+        },
+        {
+          "text": "Store it high, dry and away from heat. Write the contents on the outside."
+        },
+        {
+          "text": "Every six months, check the batteries and replace the silica gel."
+        }
+      ],
+      "check": "A phone inside the closed box does not ring. This shows some shielding, not complete protection.",
+      "warnings": [
+        "Store batteries separately from metal parts, and never loose."
+      ],
+      "links": []
+    }
+  ]
+}

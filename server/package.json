@@ -1,0 +1,16 @@
+{
+  "name": "beacon-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Beacon Knowledge Server - server and interface",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "BEACON_DOCKER_MODE=simulation node --watch src/index.js",
+    "test": "node ../scripts/test.mjs",
+    "check": "node --check src/index.js"
+  }
+}
